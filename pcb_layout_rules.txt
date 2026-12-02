@@ -8,7 +8,8 @@ Fab Min:
 	4-layer: 3.5mil (0.09mm) e.g. STM32MP153DAD
 	4-layer BGA fan-outs: Can do 3mil (Posin charges extra)
 Pref: 
-    6mil minimum (.15mm), 8mil if possible (0.2mm)
+    - 6mil preferred (.15mm) for analog/digital mixed boards
+	- 8mil (0.2mm) for digital-only boards if possible
 High current: 
     12mil if possible (0.3mm)
 
